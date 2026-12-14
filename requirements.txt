@@ -1,0 +1,16 @@
+# Versions aligned with the manuscript Methods software statement
+# (Python 3.14.3 environment used for the reported analyses)
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.17.1
+scikit-learn==1.8.0
+cma==4.0.0
+joblib==1.5.3
+matplotlib>=3.7
+PyYAML>=6.0
+pytest>=7.0
+
+# LightGBM (4.6.0) was used in the manuscript for feature selection.
+# It is not required to run the Stage 1 / Stage 2 scripts in this package
+# (Stage 2 uses scikit-learn RandomForestRegressor).
+# lightgbm==4.6.0

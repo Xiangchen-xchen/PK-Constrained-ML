@@ -1,0 +1,23 @@
+fit_params:
+- CL
+- V1
+- V2
+- KDES
+- Q
+fixed_params:
+  KM: 1.27
+  VM0: 58.6
+initial_guess:
+  CL: 0.172
+  V1: 3.3
+  V2: 2.16
+  KDES: 0.024
+  Q: 1.675
+sigma: 0.5
+cma_options:
+  maxiter: 40
+  tolfun: 1.0e-05
+  popsize: 12
+  verbose: -9
+seed: 42
+n_jobs: 1

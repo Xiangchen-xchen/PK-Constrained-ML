@@ -10,4 +10,4 @@ python scripts/run_stage2_train_predict.py --data data/pk_long.csv --split data/
 python scripts/predict_new.py --data data/new.csv --model outputs/stage2/model.joblib
 ```
 
-For new subjects, supply baseline features, dosing events and requested prediction times. Use a trusted model trained locally. This source distribution contains no cohort files, example results or trained models.
+For new subjects, supply baseline features, dosing events and requested prediction times. Use a trusted model trained locally. Run `bash examples/quickstart.sh` to reproduce the fictional three-subject example. See `examples/demo/` for its inputs and `outputs/` for reconstruction, prediction and simulation results.
